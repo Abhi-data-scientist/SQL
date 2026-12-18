@@ -4,7 +4,6 @@ CTE => common table expression
     -> it can be access before the the query is terminated
     -> this can not stored permanently 
     -> helps to break down complex queries into smaller 
-    -> 
 */
 
 with tushar_cte as 
